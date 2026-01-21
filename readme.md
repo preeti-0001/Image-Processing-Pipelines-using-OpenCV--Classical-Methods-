@@ -13,7 +13,7 @@ All implementations are **deterministic, explainable**, and based on **fundament
 ## **Q1. Blob Separation using Region-Based Analysis**
 
 **Input Image:**
-`blob_separation/img/input/img1.tif`
+<img src="inputs/img1.png" width="300" alt="Input Image 1">
 
 **Objective:**
 Separate two distinct types of blobs present in the image using classical segmentation and region-based analysis.
@@ -34,7 +34,7 @@ Separate two distinct types of blobs present in the image using classical segmen
 ## **Q2. Rice Object Extraction using Thresholding**
 
 **Input Image:**
-`rice_extraction/img/input/img2.tif`
+<img src="inputs/img2.png" width="300" alt="Example Image 2">
 
 **Objective:**
 Extract rice grains from the background using intensity-based thresholding methods.
@@ -55,9 +55,8 @@ Extract rice grains from the background using intensity-based thresholding metho
 ## **Q3. Histogram Equalization for Contrast Enhancement**
 
 **Input Images:**
-
-* `equilization_histogram/img/input/img3.tif`
-* `equilization_histogram/img/input/img4.tif`
+* <img src="inputs/img3.png" width="300" alt="Input Image 3">
+* <img src="inputs/img4.png" width="300" alt="Input Image 4">
 
 **Objective:**
 Enhance contrast in grayscale images using histogram equalization.
@@ -77,10 +76,10 @@ Enhance contrast in grayscale images using histogram equalization.
 
 **Input Images:**
 
-* `noise_removals/img/input/img5.tif`
-* `noise_removals/img/input/img6.tif`
-* `noise_removals/img/input/img7.tif`
-* `noise_removals/img/input/img8.tif`
+* <img src="inputs/img5.png" width="300" alt="Input Image 5">
+* <img src="inputs/img6.png" width="300" alt="Input Image 6">
+* <img src="inputs/img7.png" width="300" alt="Input Image 7">
+* <img src="inputs/img8.png" width="300" alt="Input Image 8">
 
 **Objective:**
 Remove salt-and-pepper noise and small unwanted structures while preserving meaningful objects.
