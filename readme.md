@@ -97,6 +97,29 @@ Remove salt-and-pepper noise and small unwanted structures while preserving mean
 
 ---
 
+
+## **Q4. Add noise to the image**
+
+**Input Images:**
+
+* <img src="inputs/img5.png" width="300" alt="Input Image 5">
+
+**Objective:**
+Add different types of 
+
+**Techniques Used:**
+
+* Median Filtering
+* Morphological Opening
+* Connected Component–Based Noise Removal
+
+**Notebooks:**
+
+* `noise_removals/morphological_image_denoising.ipynb`
+* `noise_removals/morphological_noise_removal_using_connected_components.ipynb`
+
+---
+
 ## 🧠 Design Philosophy
 
 * Classical and explainable computer vision methods
